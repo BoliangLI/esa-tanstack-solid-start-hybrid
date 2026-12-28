@@ -11,8 +11,8 @@ function HomePage() {
       <p>Zero-config @tanstack/solid-start + Nitro v3 hybrid rendering example.</p>
       <ul>
         <li><Link to="/ssr">/ssr — On-demand SSR &amp; createServerFn</Link></li>
-        <li><Link to="/ssg">/ssg — Build-time SSG</Link></li>
-        <li><Link to="/isr">/isr — Nitro routeRules ISR (10s)</Link></li>
+        <li><Link to="/ssg" reloadDocument>/ssg — Build-time SSG</Link></li>
+        <li><Link to="/isr" reloadDocument>/isr — Nitro routeRules ISR (10s)</Link></li>
         <li><Link to="/actions">/actions — Server Functions with .validator() &amp; Cookie</Link></li>
       </ul>
     </main>

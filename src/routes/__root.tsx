@@ -30,8 +30,9 @@ function RootComponent() {
         <nav style={{ display: 'flex', gap: '16px', 'margin-bottom': '24px', 'flex-wrap': 'wrap' }}>
           <Link to="/">Home</Link>
           <Link to="/ssr">SSR</Link>
-          <Link to="/ssg">SSG</Link>
-          <Link to="/isr">ISR</Link>
+          {/* Load the prerendered or cached HTML so the browser doesn't generate a new snapshot. */}
+          <Link to="/ssg" reloadDocument>SSG</Link>
+          <Link to="/isr" reloadDocument>ISR</Link>
           <Link to="/actions">Actions</Link>
         </nav>
         <Solid.Suspense>
